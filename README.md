@@ -2,6 +2,10 @@
 
 A modern React application that allows users to search GitHub profiles, explore repositories, save favorite developers, and visualize repository statistics.
 
+## 🌐 Live Demo
+
+https://github-profile-finder-by-aneek.vercel.app
+
 ## 📌 Features
 
 - 🔍 Search GitHub users by username
